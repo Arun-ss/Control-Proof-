@@ -28,6 +28,8 @@ print("Original records:", len(data))
 
 
 # STEP 2: DATA CLEANING
+# Remove records with missing essential fields
+# Remove duplicate security log entries
 print("\nSTEP 2: Cleaning data")
 
 data = data.dropna(
@@ -73,6 +75,8 @@ print("Processed CSV and Parquet files created successfully!")
 
 
 # STEP 5: DUCKDB ANALYTICS
+# Store processed security logs in Parquet format
+# Query processed security events using DuckDB
 print("\nSTEP 5: Security log analytics")
 
 connection = duckdb.connect()
